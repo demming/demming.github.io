@@ -1,0 +1,7 @@
+pre-squash branch: docs/pointer-block
+pre-squash tip:    ba19ab0921be64215fa1b4abdf6665ed46689d7a
+anchored by:       refs/heads/docs/pointer-block (retained)
+pull request:      https://github.com/demming/demming.github.io/pull/1
+
+branch history (1 commits over master):
+ba19ab0 docs: add the workstream-registry pointer block to AGENTS.md
